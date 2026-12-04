@@ -1,186 +1,186 @@
 # Digitalgardn Frontend
 
-Interface utilisateur de l'application Digitalgardn, une plateforme de mise en relation entre des milliers de freelances et des clients du monde entier. Ce projet est initialise avec Vite et utilisera un framework JavaScript moderne (React).
+Interface utilisateur de l'application Digitalgardn, une plateforme de mise en relation entre des milliers de freelances et des clients du monde entier. Ce projet est initialisé avec Vite et utilisera un framework JavaScript moderne (React).
 
 ---
 
 ## Technologies et Librairies
 
-| Categorie                | Technologie / Librairie                     |
+| Catégorie                | Technologie / Librairie                     |
 | ------------------------ | ------------------------------------------- |
 | **Framework & Build**    | React 19, Vite                              |
-| **Gestion d'etat**       | Redux Toolkit, React-Redux                  |
-| **Gestion des Donnees**  | TanStack Query (v5)                         |
+| **Gestion d'état**       | Redux Toolkit, React-Redux                  |
+| **Gestion des Données**  | TanStack Query (v5)                         |
 | **Routage**              | React Router DOM                            |
 | **Formulaires**          | React Hook Form                             |
-| **Validation de Schema** | Zod                                         |
-| **Appels API**           | Axios (Intercepteurs & Gestion centralisee) |
+| **Validation de Schéma** | Zod                                         |
+| **Appels API**           | Axios (Intercepteurs & Gestion centralisée) |
 | **UI & Style**           | Tailwind CSS, Shadcn/UI, Lucide React       |
 | **Notifications**        | Sonner                                      |
 | **Internationalisation** | i18next, react-i18next                      |
-| **Temps Reel**           | Laravel Echo, Pusher-js                     |
+| **Temps Réel**           | Laravel Echo, Pusher-js                     |
 | **Graphiques**           | Recharts                                    |
 | **Export PDF**           | jsPDF                                       |
 | **Carrousel**            | Embla Carousel                              |
-| **Theme**                | next-themes                                 |
+| **Thème**                | next-themes                                 |
 | **Environnement**        | Node.js v22.17.1, npm 10.9.2                |
 
 ---
 
-## Fonctionnalites Implementees
+## Fonctionnalités Implémentées
 
 - ✅ **Architecture Robuste et Modulaire**
-  - Organisation du code par fonctionnalites pour une maintenance simplifiee.
-  - Utilisation de hooks et d'utilitaires pour un code propre et reutilisable.
+  - Organisation du code par fonctionnalités pour une maintenance simplifiée.
+  - Utilisation de hooks et d'utilitaires pour un code propre et réutilisable.
 
-- ✅ **Systeme d'Authentification Complet**
-  - Inscription, connexion, deconnexion et recuperation des informations de l'utilisateur.
-  - Flux securise de reinitialisation de mot de passe en plusieurs etapes.
+- ✅ **Système d'Authentification Complet**
+  - Inscription, connexion, déconnexion et récupération des informations de l'utilisateur.
+  - Flux sécurisé de réinitialisation de mot de passe en plusieurs étapes.
 
-- ✅ **Gestion d'Etat Centralisee**
-  - Etat de l'application previsible et maintenable.
-  - Gestion complete du cycle de vie des appels API asynchrones.
+- ✅ **Gestion d'État Centralisée**
+  - État de l'application prévisible et maintenable.
+  - Gestion complète du cycle de vie des appels API asynchrones.
 
-- ✅ **Formulaires Intelligents et Experience Utilisateur (UX)**
-  - Validation des donnees en temps reel et gestion centralisee des erreurs.
-  - Focus automatique sur les champs invalides et desactivation pendant le chargement.
+- ✅ **Formulaires Intelligents et Expérience Utilisateur (UX)**
+  - Validation des données en temps réel et gestion centralisée des erreurs.
+  - Focus automatique sur les champs invalides et désactivation pendant le chargement.
 
-- ✅ **Interface Utilisateur (UI) Moderne et Reactive**
-  - Bibliotheque de composants d'interface coherents et reutilisables.
-  - Systeme de notifications global pour les retours utilisateur et indicateurs de chargement.
+- ✅ **Interface Utilisateur (UI) Moderne et Réactive**
+  - Bibliothèque de composants d'interface cohérents et réutilisables.
+  - Système de notifications global pour les retours utilisateur et indicateurs de chargement.
 
 - ✅ **Internationalisation (i18n)**
-  - Application entierement traduisible avec gestion des textes de l'interface et des messages d'erreur.
+  - Application entièrement traduisible avec gestion des textes de l'interface et des messages d'erreur.
   - Ajout des ressources de traduction anglaises pour les principaux modules de l'application.
 
-- ✅ **Gestion des Donnees Asynchrones (TanStack Query)**
-  - Utilisation de React Query pour la recuperation et la mise en cache des donnees.
-  - Optimisation des performances avec gestion automatique des etats loading et error.
-  - Invalidation plus complete des caches apres mutations (commandes, avis, services, portefeuille et donnees admin).
+- ✅ **Gestion des Données Asynchrones (TanStack Query)**
+  - Utilisation de React Query pour la récupération et la mise en cache des données.
+  - Optimisation des performances avec gestion automatique des états loading et error.
+  - Invalidation plus complète des caches après mutations (commandes, avis, services, portefeuille et données admin).
 
-- ✅ **Espace Profil & Parametres Utilisateur**
-  - Gestion de Profil : Mise a jour des informations et upload d'avatar.
-  - Interface Controlee : Utilisation de Sheet (Shadcn) avec etat controle (activeSheet).
+- ✅ **Espace Profil & Paramètres Utilisateur**
+  - Gestion de Profil : Mise à jour des informations et upload d'avatar.
+  - Interface Contrôlée : Utilisation de Sheet (Shadcn) avec état contrôlé (activeSheet).
   - Zone de Danger : Actions sensibles avec dialogues de confirmation et gestion des erreurs.
 
-- ✅ **Composants UI Avances & UX**
-  - WaitButton & useWait : Hook personnalise pour gerer les delais sur les actions critiques.
-  - CustomFormField : Standardisation des entrees avec validation Zod integree.
+- ✅ **Composants UI Avancés & UX**
+  - WaitButton & useWait : Hook personnalisé pour gérer les délais sur les actions critiques.
+  - CustomFormField : Standardisation des entrées avec validation Zod intégrée.
 
 - ✅ **Nouveaux Composants UI**
-  - SkillBadges : Composant reutilisable pour l'affichage des badges categories et competences avec lien.
-  - AvatarIdentity : Composant unifie pour l'affichage des avatars et identites utilisateur.
+  - SkillBadges : Composant réutilisable pour l'affichage des badges catégories et compétences avec lien.
+  - AvatarIdentity : Composant unifié pour l'affichage des avatars et identités utilisateur.
   - Table : Composant table complet (TableHeader, TableBody, TableHead, TableRow, TableCell).
   - Select : Composant select accessible base sur Radix UI.
-  - DataLoading / DataError / DataEmpty : Etats de donnees standardises et reutilisables.
-  - Skeletons metier pour listes, tables, graphiques, messages, services, taxonomies et details.
+  - DataLoading / DataError / DataEmpty : États de données standardisés et réutilisables.
+  - Skeletons métier pour listes, tables, graphiques, messages, services, taxonomies et détails.
 
-- ✅ **Routage & Layout Restructures**
+- ✅ **Routage & Layout Restructurés**
   - SiteLayout : Layout global encapsulant les pages publiques.
-  - AdminRoute : Guard de route protegeant l'espace administration par role.
-  - SettingsLayout : Layout dedie aux parametres utilisant useOutletContext pour partager les donnees.
-  - Masquage des elements de navigation pour les utilisateurs non authentifies.
+  - AdminRoute : Guard de route protégeant l'espace administration par rôle.
+  - SettingsLayout : Layout dédié aux paramètres utilisant useOutletContext pour partager les données.
+  - Masquage des éléments de navigation pour les utilisateurs non authentifiés.
 
 - ✅ **Portefeuille & Transactions**
-  - Page Transactions avec historique des operations du portefeuille.
-  - Composants TRANSACTION_TYPE pour l'affichage typee des transactions.
+  - Page Transactions avec historique des opérations du portefeuille.
+  - Composants TRANSACTION_TYPE pour l'affichage typé des transactions.
   - Liens vers Portefeuille et Transactions dans le menu utilisateur et le header.
-  - Routes dashboard dediees pour le portefeuille et ses transactions.
+  - Routes dashboard dédiées pour le portefeuille et ses transactions.
 
-- ✅ **Systeme de Commandes Complet**
+- ✅ **Système de Commandes Complet**
   - Pages, routes et composants complets pour la gestion des commandes.
   - Flux d'achat avec ServicePurchaseDialog et ServiceInstructionsDialog.
-  - Menu d'actions dynamique avec transitions de statuts selon le role (vendeur/acheteur).
+  - Menu d'actions dynamique avec transitions de statuts selon le rôle (vendeur/acheteur).
   - Affichage du statut de commande dans ConversationItem et ChatWindow.
 
-- ✅ **Messagerie Avancee**
+- ✅ **Messagerie Avancée**
   - Badge de messages non lus par conversation.
-  - Liaison conversations-commandes avec affichage du statut dans l'en-tete.
-  - Compteur de messages non lus initialise en temps reel.
+  - Liaison conversations-commandes avec affichage du statut dans l'en-tête.
+  - Compteur de messages non lus initialisé en temps réel.
   - Envoi de fichiers dans les conversations.
-  - Affichage des pieces jointes dans les bulles de messages.
-  - Rafraichissement des conversations et messages apres envoi.
+  - Affichage des pièces jointes dans les bulles de messages.
+  - Rafraîchissement des conversations et messages après envoi.
 
-- ✅ **Notifications & Temps Reel**
+- ✅ **Notifications & Temps Réel**
   - Slice Redux pour les notifications globales avec badge dans le header.
   - Hook useRealtimeSubscriptions pour la gestion globale des canaux WebSocket.
-  - Abonnements temps reel : commandes, messages, portefeuille.
-  - Invalidation automatique du cache TanStack Query lors des evenements broadcast.
+  - Abonnements temps réel : commandes, messages, portefeuille.
+  - Invalidation automatique du cache TanStack Query lors des événements broadcast.
 
-- ✅ **Systeme d'Avis**
-  - Composants et schemas pour la creation d'avis apres commande terminee.
-  - Affichage de la liste des avis avec note sur la page de detail du service.
-  - Saisie d'avis integree directement en fin de conversation.
+- ✅ **Système d'Avis**
+  - Composants et schémas pour la création d'avis après commande terminée.
+  - Affichage de la liste des avis avec note sur la page de détail du service.
+  - Saisie d'avis intégrée directement en fin de conversation.
 
 - ✅ **Tableau de Bord Freelance**
   - Page et composants du tableau de bord avec statistiques.
   - Visualisations graphiques via Recharts.
   - Invalidation intelligente du cache lors des mutations.
-  - Liste des avis recents et cartes de chargement dediees aux widgets du dashboard.
-  - Bouton de rafraichissement global pour recharger les donnees principales du dashboard.
+  - Liste des avis récents et cartes de chargement dédiées aux widgets du dashboard.
+  - Bouton de rafraîchissement global pour recharger les données principales du dashboard.
 
 - ✅ **Espace Administration**
-  - AdminLayout avec navigation laterale et protection par role.
+  - AdminLayout avec navigation latérale et protection par rôle.
   - Tableau de bord admin : statistiques globales (utilisateurs, services, commandes).
   - Gestion des utilisateurs : liste et modification du statut (actif/inactif/banni).
   - Gestion des services : liste, approbation et rejet.
-  - Gestion des commandes : liste avec details.
-  - Gestion des categories : CRUD complet avec CategoryFormDialog et selection de parent.
-  - Gestion des competences : CRUD complet avec CompetenceFormDialog.
+  - Gestion des commandes : liste avec détails.
+  - Gestion des catégories : CRUD complet avec CategoryFormDialog et sélection de parent.
+  - Gestion des compétences : CRUD complet avec CompetenceFormDialog.
   - Pages admin pour avis, portefeuilles, transactions et langues.
-  - Tableau de bord admin enrichi avec activite recente, tendances mensuelles, stats avis et finance plateforme.
+  - Tableau de bord admin enrichi avec activité récente, tendances mensuelles, stats avis et finance plateforme.
   - Navigation admin enrichie avec sections catalogue, finance et toggles theme/langue.
   - Gestion du statut et affichage des badges dans les vues admin.
-  - AdminPageHeader : En-tete partage avec bouton refresh et indicateur isFetching.
+  - AdminPageHeader : En-tête partagé avec bouton refresh et indicateur isFetching.
   - Organisation des features admin par domaine (users/, services/, commandes/, stats/, categories/, competences/).
-  - Affichage de la derniere activite et du nombre de jours d'inactivite des utilisateurs.
-  - Skeletons dedies aux tables et listes recentes de l'administration.
+  - Affichage de la dernière activité et du nombre de jours d'inactivité des utilisateurs.
+  - Skeletons dédiés aux tables et listes récentes de l'administration.
 
-- ✅ **Navigation Contextuelle et Pages Partagees**
+- ✅ **Navigation Contextuelle et Pages Partagées**
   - NavigationContext centralise les chemins publics, dashboard et admin.
-  - Pages de detail reutilisees selon le contexte pour services, freelances, categories et competences.
-  - Mini cartes reutilisables pour categories, competences et services.
+  - Pages de détail réutilisées selon le contexte pour services, freelances, catégories et compétences.
+  - Mini cartes réutilisables pour catégories, compétences et services.
   - Masquage des actions publiques d'achat et de contact pour les administrateurs.
 
 - ✅ **Catalogue, Langues et Freelances**
   - Module langues complet avec pages publiques, composants, filtres, routes et traductions.
-  - Gestion admin des langues avec API, hooks React Query, schema Zod et formulaire dedie.
-  - Affichage des langues sur le detail freelance et filtrage des services par langue.
+  - Gestion admin des langues avec API, hooks React Query, schéma Zod et formulaire dédié.
+  - Affichage des langues sur le détail freelance et filtrage des services par langue.
   - Section des meilleurs freelances sur la page d'accueil.
-  - Pages de detail categorie et competence basees sur les slugs.
+  - Pages de détail catégorie et compétence basées sur les slugs.
 
 - ✅ **Filtres, Pagination et Synchronisation URL**
-  - FilterBar, PaginationBar et SearchBar reutilisables sur les listes.
-  - Support generalise des filtres et de la pagination dans les APIs frontend et les hooks React Query.
+  - FilterBar, PaginationBar et SearchBar réutilisables sur les listes.
+  - Support généralisé des filtres et de la pagination dans les APIs frontend et les hooks React Query.
   - Hook useUrlFilters pour synchroniser les filtres avec l'URL.
-  - Filtres admin pour utilisateurs, services, commandes, transactions, avis, portefeuilles, categories, competences et langues.
-  - Bouton de rafraichissement centralise dans FilterBar via la prop onRefetch.
+  - Filtres admin pour utilisateurs, services, commandes, transactions, avis, portefeuilles, catégories, compétences et langues.
+  - Bouton de rafraîchissement centralisé dans FilterBar via la prop onRefetch.
 
-- ✅ **Gestion Avancee des Services**
-  - ServiceForm multi-etapes pour creation et edition des services.
+- ✅ **Gestion Avancée des Services**
+  - ServiceForm multi-étapes pour création et édition des services.
   - Validation des fichiers existants et nouveaux.
-  - Synchronisation des fichiers avec reordonnancement et suppression selective.
+  - Synchronisation des fichiers avec réordonnancement et suppression sélective.
   - ServicesTable et ServiceRowActions pour les listes dashboard et admin.
-  - FilePickerButton generique pour les selections de fichiers.
+  - FilePickerButton générique pour les sélections de fichiers.
 
 - ✅ **Export PDF des Commandes**
-  - Generation de facture PDF avec jsPDF.
-  - Bouton d'export integre dans la liste des commandes.
-  - Traductions dediees pour le contenu de facture.
+  - Génération de facture PDF avec jsPDF.
+  - Bouton d'export intégré dans la liste des commandes.
+  - Traductions dédiées pour le contenu de facture.
 
-- ✅ **Theme, Langue et Ergonomie**
+- ✅ **Thème, Langue et Ergonomie**
   - ThemeProvider avec support du mode sombre.
-  - Toggles de theme et de langue dans le header et le layout admin.
-  - Persistance de la langue selectionnee dans localStorage.
+  - Toggles de thème et de langue dans le header et le layout admin.
+  - Persistance de la langue sélectionnée dans localStorage.
   - ScrollToTop dans le site principal et l'administration.
   - Barre de navigation extraite dans Navbar avec bouton retour et recherche.
-  - Logo, favicon et splash screen anime bases sur l'identite visuelle de l'application.
+  - Logo, favicon et splash screen animé basés sur l'identité visuelle de l'application.
 
-- ✅ **Profil et Onboarding Ameliores**
+- ✅ **Profil et Onboarding Améliorés**
   - Gestion de l'avatar existant dans le formulaire profil.
-  - Reset du formulaire utilisateur apres modification.
-  - Schema avatar avec discriminated union pour differencier avatar existant et nouveau fichier.
-  - Scroll ajoute dans la page de configuration freelancer.
+  - Reset du formulaire utilisateur après modification.
+  - Schéma avatar avec discriminated union pour différencier avatar existant et nouveau fichier.
+  - Scroll ajouté dans la page de configuration freelancer.
 
 ---
 
@@ -224,7 +224,7 @@ Interface utilisateur de l'application Digitalgardn, une plateforme de mise en r
 
 ## Installation et Lancement
 
-Suivez ces etapes pour configurer et lancer le projet sur votre machine locale.
+Suivez ces étapes pour configurer et lancer le projet sur votre machine locale.
 
 **1. Cloner le projet**
 
