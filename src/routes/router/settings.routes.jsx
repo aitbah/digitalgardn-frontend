@@ -2,7 +2,7 @@ import { SettingsLayout } from "@/components/layout/SettingsLayout";
 import { DangerZonePage } from "@/pages/settings/DangerZonePage";
 import { PersonalInfoPage } from "@/pages/settings/PersonalInfoPage";
 import { SecurityPage } from "@/pages/settings/SecurityPage";
-import { SettingsPage } from "@/pages/settings/settingsPage";
+import { SettingsPage } from "@/pages/settings/SettingsPage";
 
 /**
  * Definit les routes liees aux parametres du compte utilisateur

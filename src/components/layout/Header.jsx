@@ -5,7 +5,7 @@ import { AUTH_STATUS } from "@/features/auth/auth.constants";
 import { UserMenu } from "./UserMenu";
 import { useTranslation } from "react-i18next";
 import { AuthButtons } from "./AuthButtons";
-import { Logo } from "./logo";
+import { Logo } from "./Logo";
 import { BackButton } from "@/components/shared/BackButton";
 import { ThemeToggle } from "@/components/shared/ThemeToggle";
 import { LanguageToggle } from "@/components/shared/LanguageToggle";

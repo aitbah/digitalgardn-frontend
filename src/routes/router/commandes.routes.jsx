@@ -1,4 +1,4 @@
-import { CommandesPage } from "@/pages/commandes/commandesPage";
+import { CommandesPage } from "@/pages/commandes/CommandesPage";
 
 /**
  * Definit la route des commandes pour tout utilisateur authentifie
